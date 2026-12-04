@@ -56,6 +56,6 @@ Static site: push to GitHub and import in Vercel (or `vercel --prod`). No settin
 ## Citation
 
 See `CITATION.cff`. Data © European Union, Eurostat, reused under the
-[Eurostat open data policy](https://ec.europa.eu/eurostat/about-us/policies/copyright).
+[Eurostat open data policy](https://ec.europa.eu/eurostat/web/main/help/copyright-notice).
 
-Developed by [Darliane Ribeiro Cunha, PhD](https://cunha-data-science.vercel.app/).
+Developed by [Darliane Ribeiro Cunha, PhD](https://cunha-data-science.vercel.app/) ([ORCID 0000-0003-2548-1237](https://orcid.org/0000-0003-2548-1237)).
